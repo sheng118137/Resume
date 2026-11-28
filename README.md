@@ -40,7 +40,7 @@
 
 ## 代表軟體開發專題 (Featured Projects)
 
-### 1. [書嶼 BookISLE — 前後端分離線上書店電商平台](104-208-89-10.sslip.io/)
+### 1. [書嶼 BookISLE — 前後端分離線上書店電商平台](https://104-208-89-10.sslip.io)
 - **擔任角色**：團隊專題組長 ＆ 核心架構開發
 - **使用技術**：`Vue 3 (Vite / Pinia)`、`ASP.NET Core MVC & Web API`、`EF Core`、`MS SQL Server`、`Google Gemini API`、`綠界金流 (ECPay)`
 - **核心實作亮點**：
