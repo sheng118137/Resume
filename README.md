@@ -40,15 +40,16 @@
 
 ## 代表軟體開發專題 (Featured Projects)
 
-### 1. [書嶼 BookISLE — 前後端分離線上書店電商平台](https://104-208-89-10.sslip.io)
+### 1. 書嶼 BookISLE — 前後端分離線上書店電商平台
+- **專案連結**：[前台展示](https://104-208-89-10.sslip.io) ｜ [後台管理](https://104-208-89-10.sslip.io/Admin/AdminLogin?returnUrl=%2FAdmin%2F)（測試帳號：`manager01` / 密碼：`123456`）
+  > *註：部署於 Azure 免費層方案，首次啟動需冷開機約 10 秒，載入資料庫功能前請稍候並重新整理。*
 - **擔任角色**：團隊專題組長 ＆ 核心架構開發
-- **使用技術**：`Vue 3 (Vite / Pinia)`、`ASP.NET Core MVC & Web API`、`EF Core`、`MS SQL Server`、`Google Gemini API`、`綠界金流 (ECPay)`
+- **技術棧**：`Vue 3 (Vite / Pinia)`、`ASP.NET Core MVC & Web API`、`EF Core`、`MS SQL Server`、`Google Gemini API`、`綠界金流 (ECPay)`
 - **核心實作亮點**：
-  - **架構統籌與版控規範**：制定 Git Flow 分支管理與 RESTful API 介面規格，主導底層架構建置、資料庫整合與跨模組除錯支援。
+  - **架構統籌與版控規範**：制定 Git Flow 分支策略與 RESTful API 介面規格，主導底層架構建置、資料庫 Schema 整合與跨模組除錯。
   - **無限階層分類與動態麵包屑**：採用**資料表自我關聯 (Self-Referencing)** 結構設計，結合遞迴查詢與反向排序演算法，實作多層級圖書分類管理與前台動態麵包屑導覽。
-  - **第三方金流驗簽與交易一致性**：串接**綠界金流 (ECPay)** 刷卡流程與 Server 端回傳驗簽機制，確保付款授權成功後自動更新訂單狀態並精準扣減庫存。
-  - **AI 智慧客服與評論權限控管**：整合 **Google Gemini API** 實作自然語言找書推薦與即時訂單查詢客服；開發商品 CRUD 模組、登入限定評論驗證與後台精選管理功能。
-###由於架設是以Azure架設，因此需等待10秒後刷新頁面才可以使用資料庫功能，[BookISLE後台網址](https://104-208-89-10.sslip.io/Admin/AdminLogin?returnUrl=%2FAdmin%2F),最高權限為帳號:manager01,密碼:123456
+  - **第三方金流驗簽與交易一致性**：串接**綠界金流 (ECPay)** 刷卡流程與後端 `CheckMacValue` 驗簽機制，確保付款授權成功後自動更新訂單狀態並精準扣減庫存。
+  - **AI 智慧客服與權限控管**：整合 **Google Gemini API** 實作自然語言書籍推薦與即時訂單查詢；開發商品 CRUD 模組、登入限定評論驗證與後台精選管理功能。
 
 ### 2. [Smart Coffee System — 咖啡廳 POS 與後台營運管理系統](https://github.com/sheng118137/SmartCoffeeSystem)
 - **擔任角色**：個人專題（獨立全端開發）
