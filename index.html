@@ -500,9 +500,9 @@
     </style>
 </head>
 
-<!-- 預設採用業界資深工程師最推薦的「單頁 A4 標準版」 -->
+<!-- 版面鎖定為含自傳的「A4 雙頁版」 -->
 
-<body class="mode-single-page">
+<body class="mode-two-page">
     <div class="resume-container" id="resumeRoot">
 
         <!-- ==================== 第一頁：全端技術、核心專題與重點經歷 (標準單頁 A4) ==================== -->
@@ -660,7 +660,7 @@
                                             Core、MSSQL、Gemini API、綠界 ECPay</span>
                                         <a id="linkProject1" href="https://104-208-89-10.sslip.io/"
                                             target="_blank" class="text-decoration-none text-primary fw-medium ms-1"
-                                            style="white-space: nowrap;"><i class="bi bi-github me-1"></i>Repo</a>
+                                            style="white-space: nowrap;"><i class="bi bi-globe me-1"></i>Demo</a>
                                     </div>
                                     <div class="project-content-wrap">
                                         <ul class="project-bullets">
@@ -908,7 +908,7 @@
                     <div class="mb-3">
                         <label class="form-label fw-bold">2. 團隊專題《書嶼 BookISLE》網址</label>
                         <input type="text" class="form-control form-control-sm" id="inputProject1Url"
-                            value="https://github.com/sheng118137/BookISLE">
+                            value="https://104-208-89-10.sslip.io/">
                     </div>
                     <div class="mb-2">
                         <label class="form-label fw-bold">3. 個人專題《Smart Coffee System》網址</label>
@@ -955,7 +955,7 @@
         // 套用自訂網址並同步更新連結與 QR Code
         function applyCustomUrls() {
             const resumeUrl = document.getElementById('inputResumeUrl').value.trim() || 'https://github.com/sheng118137/Resume';
-            const proj1Url = document.getElementById('inputProject1Url').value.trim() || 'https://github.com/sheng118137/BookISLE';
+            const proj1Url = document.getElementById('inputProject1Url').value.trim() || 'https://104-208-89-10.sslip.io/';
             const proj2Url = document.getElementById('inputProject2Url').value.trim() || 'https://github.com/sheng118137/SmartCoffeeSystem';
 
             const headerGithub = document.getElementById('headerGithubLink');

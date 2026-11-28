@@ -2,7 +2,7 @@
 
 ### 全端軟體工程師 (Full-Stack Engineer) ｜ C# ASP.NET Core & Vue.js & WinForms
 
-[![Online Resume](https://img.shields.io/badge/📄_線上履歷_(GitHub_Pages)-點擊瀏覽_A4_標準版-2563eb?style=for-the-badge)](https://sheng118137.github.io/Resume/)
+[![Online Resume](https://img.shields.io/badge/📄_線上履歷_(GitHub_Pages)-點擊瀏覽_A4_雙頁含自傳版-2563eb?style=for-the-badge)](https://sheng118137.github.io/Resume/)
 [![Email](https://img.shields.io/badge/Email-shengliao379%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shengliao379@gmail.com)
 
 > 💡 **關於我**  
@@ -81,6 +81,6 @@
 
 ## 📬 聯絡方式 (Contact)
 
-- **線上互動式 A4 履歷 (可切換單/雙頁與下載 PDF)**：[https://sheng118137.github.io/Resume/](https://sheng118137.github.io/Resume/)
+- **線上 A4 雙頁履歷 (含自傳與歷年實績)**：[https://sheng118137.github.io/Resume/](https://sheng118137.github.io/Resume/)
 - **Email**：[shengliao379@gmail.com](mailto:shengliao379@gmail.com)
 - **求職地點**：高雄 / 台南 / 遠端
