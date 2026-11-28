@@ -41,8 +41,8 @@
 ## 代表軟體開發專題 (Featured Projects)
 
 ### 1. 書嶼 BookISLE — 前後端分離線上書店電商平台
-- **專案連結**：[前台展示](https://104-208-89-10.sslip.io) ｜ [後台管理](https://104-208-89-10.sslip.io/Admin/AdminLogin?returnUrl=%2FAdmin%2F)（測試帳號：`manager01` / 密碼：`123456`）
-  > *註：部署於 Azure 免費層方案，首次啟動需冷開機約 10 秒，載入資料庫功能前請稍候並重新整理。*
+- **專案連結**：[前台展示](https://104-208-89-10.sslip.io/) ｜ [後台管理](https://104-208-89-10.sslip.io/Admin/)（測試帳號：`admin01` 或 `manager01` ｜ 密碼：`123456`）
+  > *註：資料庫架設在 Azure，首次啟動需冷開機約 10 秒，載入資料庫功能前請稍候並重新整理。*
 - **擔任角色**：團隊專題組長 ＆ 核心架構開發
 - **技術棧**：`Vue 3 (Vite / Pinia)`、`ASP.NET Core MVC & Web API`、`EF Core`、`MS SQL Server`、`Google Gemini API`、`綠界金流 (ECPay)`
 - **核心實作亮點**：
