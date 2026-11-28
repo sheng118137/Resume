@@ -503,64 +503,6 @@
 <!-- 預設採用業界資深工程師最推薦的「單頁 A4 標準版」 -->
 
 <body class="mode-single-page">
-
-    <!-- 頂部控制列 (列印與轉存 PDF 時自動隱藏) -->
-    <div class="control-bar no-print">
-        <div class="container-fluid d-flex flex-wrap justify-content-between align-items-center gap-2"
-            style="max-width: 1140px;">
-            <div class="d-flex align-items-center gap-2">
-                <span class="badge bg-primary">A4 標準尺寸鎖定</span>
-                <span class="fw-bold small">廖英盛 全端工程師履歷</span>
-                <span class="text-white-50 small d-none d-lg-inline">| 210mm × 297mm 精準排版</span>
-            </div>
-
-            <div class="d-flex flex-wrap align-items-center gap-2">
-                <!-- 螢幕預覽縮放 (不影響實際 A4 列印尺寸) -->
-                <div class="btn-group btn-group-sm d-none d-md-inline-flex" role="group" title="調整螢幕預覽顯示大小，列印時自動維持標準A4">
-                    <button type="button" class="btn btn-outline-light active" id="zoom100"
-                        onclick="setZoom(1)">100%</button>
-                    <button type="button" class="btn btn-outline-light" id="zoom85" onclick="setZoom(0.85)">85%
-                        適應螢幕</button>
-                </div>
-
-                <!-- 單頁 / 雙頁模式切換 -->
-                <div class="btn-group btn-group-sm" role="group" aria-label="Page mode toggle">
-                    <button type="button" class="btn btn-light fw-bold text-dark" id="btnSinglePage"
-                        onclick="setPageMode('single')">
-                        <i class="bi bi-file-earmark-check me-1"></i>單頁標準版 (1P A4 推薦)
-                    </button>
-                    <button type="button" class="btn btn-outline-light" id="btnTwoPage" onclick="setPageMode('two')">
-                        <i class="bi bi-files me-1"></i>加附自傳頁 (2P A4)
-                    </button>
-                </div>
-
-                <!-- 更換照片按鈕 -->
-                <button type="button" class="btn btn-sm btn-outline-info text-white"
-                    onclick="document.getElementById('avatarInput').click()">
-                    <i class="bi bi-camera me-1"></i>更換照片
-                </button>
-                <input type="file" id="avatarInput" accept="image/*" class="d-none"
-                    onchange="handleAvatarUpload(event)">
-
-                <!-- 編輯 QR Code 連結按鈕 -->
-                <button type="button" class="btn btn-sm btn-outline-warning text-white" data-bs-toggle="modal"
-                    data-bs-target="#qrModal">
-                    <i class="bi bi-qr-code me-1"></i>設定作品網址
-                </button>
-
-                <!-- 匯出 PDF 按鈕組 -->
-                <button type="button" class="btn btn-sm btn-success fw-bold px-3" onclick="window.print()"
-                    title="文字可選取、向量最高畫質，請於列印視窗確認紙張為 A4、邊界為無">
-                    <i class="bi bi-printer-fill me-1"></i>A4 列印 / 另存 PDF
-                </button>
-                <button type="button" class="btn btn-sm btn-primary fw-bold" onclick="downloadDirectPDF()"
-                    id="btnDownloadPdf">
-                    <i class="bi bi-download me-1"></i>直接下載 PDF
-                </button>
-            </div>
-        </div>
-    </div>
-
     <div class="resume-container" id="resumeRoot">
 
         <!-- ==================== 第一頁：全端技術、核心專題與重點經歷 (標準單頁 A4) ==================== -->
@@ -570,7 +512,6 @@
                 <div class="avatar-wrapper" onclick="document.getElementById('avatarInput').click()" title="點擊更換個人照片">
                     <img id="avatarImg" src="./static/avatar.png"
                         onerror="this.onerror=null; this.src='./static/avatar-default.svg';" alt="廖英盛 個人照">
-                    <div class="avatar-hover-tip no-print">點擊更換<br>個人照片</div>
                 </div>
 
                 <div class="header-main">
@@ -717,7 +658,7 @@
                                     <div class="project-subline">
                                         <span><strong>技術棧：</strong>Vue 3 (Vite/Pinia)、ASP.NET Core MVC &amp; Web API、EF
                                             Core、MSSQL、Gemini API、綠界 ECPay</span>
-                                        <a id="linkProject1" href="https://github.com/sheng118137/BookISLE"
+                                        <a id="linkProject1" href="https://104-208-89-10.sslip.io/"
                                             target="_blank" class="text-decoration-none text-primary fw-medium ms-1"
                                             style="white-space: nowrap;"><i class="bi bi-github me-1"></i>Repo</a>
                                     </div>
